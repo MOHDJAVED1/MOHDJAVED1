@@ -1,23 +1,23 @@
-# Hi 👋, I'm Mohd Javed
+# 👋 Hi, I'm Mohd Javed
 
 💻 Java | Spring Boot | Angular Developer  
 📍 Uttar Pradesh, India  
 🏢 System Engineer  
 
-I am a software developer with **4 years of experience building enterprise applications using Java, Spring Boot, Angular, and REST APIs.**  
-I enjoy developing scalable backend services and responsive frontend applications.
+I am a software developer with **3+ years of experience building enterprise applications using Java, Spring Boot, and Angular.**  
+I enjoy building scalable backend services, secure APIs, and responsive frontend applications.
 
 ---
 
 # 🚀 Tech Stack
 
-### Backend
+## Backend
 - Java
 - Spring Boot
 - Microservices
 - REST APIs
 
-### Frontend
+## Frontend
 - Angular
 - TypeScript
 - HTML
@@ -26,11 +26,12 @@ I enjoy developing scalable backend services and responsive frontend application
 - Tailwind CSS
 - Angular Material
 
-### Database
+## Database
 - Oracle SQL
 - PL/SQL
+- MySQL
 
-### Tools
+## Tools
 - Git
 - Maven
 - Postman
@@ -38,9 +39,9 @@ I enjoy developing scalable backend services and responsive frontend application
 
 ---
 
-# 📂 Featured Project
+# 📂 Featured Projects
 
-## Vendor Lifecycle Management System
+## 🏢 Vendor Lifecycle Management System
 
 Enterprise application used for **Vendor Lifecycle Management**, including:
 
@@ -50,22 +51,48 @@ Enterprise application used for **Vendor Lifecycle Management**, including:
 - Invoice Processing
 - Claim Reimbursement
 
+### 🔐 Security Implementation
+
+Implemented multiple security layers to protect sensitive data and ensure payload integrity.
+
+- Implemented **RSA encryption** for secure key exchange between frontend and backend.
+- Used **AES-256 encryption** to encrypt API payloads, preventing data theft from the browser Network tab.
+- Implemented **payload encryption and decryption** for secure API communication.
+- Used **hashing for uploaded file validation** to ensure file integrity and prevent corrupted or tampered files.
+- Added validation mechanisms to detect **payload manipulation or unauthorized access attempts**.
+
 ### Tech Used
 Java | Spring Boot | Angular | Oracle SQL | REST APIs
 
 ---
 
-# 🧠 What I Do
+## 📄 Document Management System
 
-✔ Build REST APIs using Spring Boot  
-✔ Develop Angular UI components  
-✔ Implement Microservices architecture  
-✔ Debug and resolve production issues  
-✔ Optimize database queries and backend performance  
+Web application for managing and securing document uploads.
+
+### Features
+- Upload documents
+- Update documents
+- Delete documents
+- Secure file handling
+- API-based document access
+
+### Tech Used
+Java | Spring Boot | Angular | MySQL
 
 ---
 
-# 📈 GitHub Stats
+# 🧠 What I Work On
+
+✔ Backend development using Java & Spring Boot  
+✔ Building secure REST APIs  
+✔ Angular UI development  
+✔ Debugging production issues  
+✔ Database query optimization  
+
+---
+
+# 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MOHDJAVED1&show_icons=true)
 
@@ -73,4 +100,8 @@ Java | Spring Boot | Angular | Oracle SQL | REST APIs
 
 # 📫 Connect With Me
 
-📧 Email: javedkhan1078692@gmail.com
+📧 Email: javedkhan1078692@gmail.com  
+
+---
+
+⭐ If you like my work, consider starring my repositories.
